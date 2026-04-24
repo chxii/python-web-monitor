@@ -1,0 +1,20 @@
+demo_mode: true
+
+targets:
+  - name: "TechStore Laptop"
+    url: "https://example-techstore.com/laptop-pro"
+    selector: ".price"
+    interval: 8
+    notify: "console"
+
+  - name: "GitHub Trending"
+    url: "https://github.com/trending"
+    selector: "h2.h3"
+    interval: 12
+    notify: "console"
+
+  - name: "HN Front Page"
+    url: "https://news.ycombinator.com"
+    selector: ".titleline > a"
+    interval: 10
+    notify: "console"
